@@ -20,7 +20,7 @@ This repository holds documentation, screenshots and videos, without the code. E
 
 ## Videos
 
-Four short silent videos in [videos/](videos/LEGENDES.md): a tour of the three windows (decisions page included), an agent at work, the conversation lock, the phone view. Captions are in French.
+A narrated one-minute presentation in French ([V0-presentation-commentee.mp4](videos/V0-presentation-commentee.mp4)), then four short silent videos in [videos/](videos/LEGENDES.md): a tour of the three windows (decisions page included), an agent at work, the conversation lock, the phone view. Captions are in French.
 
 ## Today and the goal
 

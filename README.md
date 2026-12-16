@@ -20,7 +20,7 @@ Ce dépôt contient la documentation, des captures et des vidéos, sans le code.
 
 ## Vidéos
 
-Quatre vidéos courtes et muettes dans [videos/](videos/LEGENDES.md) : le tour des trois fenêtres (page des décisions comprise), un agent au travail, le verrou des conversations, la vue du téléphone.
+Une présentation commentée d'environ une minute ([V0-presentation-commentee.mp4](videos/V0-presentation-commentee.mp4)), puis quatre vidéos courtes et muettes dans [videos/](videos/LEGENDES.md) : le tour des trois fenêtres (page des décisions comprise), un agent au travail, le verrou des conversations, la vue du téléphone.
 
 ## Aujourd'hui et la cible
 
